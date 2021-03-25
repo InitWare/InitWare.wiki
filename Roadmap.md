@@ -17,3 +17,4 @@ In general:
 * Split out System V compatibility into a generator.
 * Generally slim down the manager binary, e.g. by exporting parsing functionality elsewhere.
 * Allow unit types to be implemented by external processes, e.g. by exporting the unit v-table (or something like it) over the D-Bus.
+* Port to Illumos? EPoll and friends are available now. Only operation in user manager mode need be supported; SMF is already the gold standard for system management.
