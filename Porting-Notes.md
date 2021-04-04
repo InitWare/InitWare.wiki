@@ -19,10 +19,24 @@ The codebase from which the InitWare Suite was forked, the X Desktop Group's
 >selinux, audit, inotify, statfs, O_DIRECTORY, O_NOATIME, /proc/$PID/root,
 >waitid(), SCM_CREDENTIALS, SCM_RIGHTS, mkostemp(), /dev/input, ...
 
-An intimidatingly hugely list Let's put aside that several of these are, in
-fact, POSIX standard facilities (namely SCM_RIGHTS, mkostemp(), waitid(),
-O_DIRECTORY, and POSIX capabilities.)
+An intimidatingly huge list!
 
+Let's put aside that several of these are, in fact, POSIX standard facilities
+(namely SCM_RIGHTS, mkostemp(), waitid(), O_DIRECTORY, and POSIX capabilities.)
+Poettering once said:
+
+> I think you might be able to find a job opening as sheep herder in Scotland or
+> so, which still works basically the same as 200 years ago. There, things won't
+> be so damn fast as in the computer industry. And if you are lucky then cell phone
+> reception won't be available in the Scottish highlands
+
+I can tell Poettering as a Highlander (by grace of God) that we have mobile
+phone reception in the Highlands and have had for some time. To label
+a whole suite of functionality as Linux-only when in fact it has been in the
+POSIX standard for years makes one wonder whether it's his place that "works
+the same as 200 years ago." No signal to look it up with?
+
+Portability appears ill-defined here.
 We must make a clearer definition of what portability means, lest we should 
 hold ourselves to an impossible standard. Portability in the sense of
 maintaining an identical feature-set on every platform is indeed outwith the
@@ -47,7 +61,7 @@ they might know what they must do.
 
 ## CGroups
 
-InitWare uses GNU/Linux Control Groups to two ends:
+InitWare's GNU/Linux port uses Control Groups to two ends:
 
 - resource management
 - unescapable process tracking
@@ -56,15 +70,15 @@ Resource management is entirely optional (a limited form of it is provided by
 POSIX-standard rlimits,) although we hope to (optionally) adopt mechanisms
 provided by our target platforms, e.g. FreeBSD Jails.
 
-Unescapable process tracking is useful - it appears that CGroups are in fact a
-clone of Illumos' Process Contracts, which SMF used as the first service manager
-(to my knowledge) to provide unescapable service tracking. It is still optional.
+Unescapable process tracking is useful - it appears that CGroups are in fact
+inspired by Illumos' Process Contracts, which SMF used as the first service
+manager (to my knowledge) to provide unescapable service tracking. 
 
 InitWare uses the PROC event filter for Kernel Queues to provide this on BSD
 platforms, using a very light abstraction over this called PTGroups, which ought
 to work with any other platform which can provide notification of the forks and
 exits of a process (and all its children, and which does not require explicitly
-watching the children, lest a race condition appear) forks and exits
+watching the children, lest a race condition appear.)
 
 ## FANotify
 
