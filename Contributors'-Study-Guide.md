@@ -26,7 +26,7 @@ Unix really lived up to the the "Unix Philosophy".
 disabuse yourself of any Java or C++-inspired misunderstandings of what he meant
 object-oriented programming to mean.
 4. Read M. P. Weiher's
-(What Alan Kay Got Wrong About Objects)[https://blog.metaobject.com/2019/11/what-alan-kay-got-wrong-about-objects.html].
+[What Alan Kay Got Wrong About Objects](https://blog.metaobject.com/2019/11/what-alan-kay-got-wrong-about-objects.html).
 
 These should help you to appreciate some diverse philosophies of software, all
 of which in fact share many common principles, even though they are expressed in
