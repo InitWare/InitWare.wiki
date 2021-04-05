@@ -10,7 +10,7 @@ of the subject, and elements of the philosophies which give direction to
 InitWare's development. It is assumed that you have some basic familiarity with
 how Unix-like systems work and what a daemon is.
 
-## Philosophy
+## Philosophical matters of software
 
 It is important to understand why we might want our systems to realise certain
 concepts, principles, and design choices.
@@ -61,10 +61,14 @@ particular focus on how he describes the operation of System V-style rc.
 [the original USENIX paper](https://www.usenix.org/legacy/event/lisa05/tech/full_papers/adams/adams.pdf)
 on Solaris' SMF.
 4. Read the Ubuntu Wiki article
-[`ReplacementInit`](https://wiki.ubuntu.com/ReplacementInit).
+[`ReplacementInit`](https://wiki.ubuntu.com/ReplacementInit), the founding
+document of Upstart, and particularly consider whether event-based semantics
+are really the solution to the problems posed.
 5. Read Lennart Poettering's
-[Rethinking PID 1](http://0pointer.de/blog/projects/systemd.html)
-6. Read Jonathon de Boyne Pollard's
+[Rethinking PID 1](http://0pointer.de/blog/projects/systemd.html), which
+introduced systemd for the first time and argues against the event-based
+approach.
+6. Read Jonathag n de Boyne Pollard's
 [Readiness protocol problems with Unix daemons](http://jdebp.uk/FGA/unix-daemon-readiness-protocol-problems.html).
 
 These should furnish you with a good understanding of why traditional Unix
@@ -85,10 +89,19 @@ power, flexibility, and limitations alike, is crucial.
 [systemd - Job propagation through dependencies](https://bl33pbl0p.github.io/systemd_dependency).
 4. Read bl33pbl0p's
 [Some rebuttals and additions to vezzy-fnord's "Structural and semantic deficiencies[...]"](https://bl33pbl0p.github.io/semantic_def).
-5. Read vezzy fnord's
+5. Read vezzy-fnord's
 [systemd, 10 years later: a historical and technical retrospective](https://blog.darknedgy.net/technology/2020/05/02/0/)
 
-## Other problems of systemd
+## Problems of systemd
+
+Try to think of some of these yourself.
+
+An intimate familiarity with the Holy Trinity is helpful here.
+Consider `.device` units for example, and how
+they are very different to other units. A dependency generally causes
+the dependent to be automatically started before the depender, but devices
+cannot be 'started'. A start job on a `.device` unit simply waits to see
+if the device will appear or not.
 
 Remind yourself of the work you read earlier on philosophies of software, and
 now read D. J. Bernstein's
@@ -96,4 +109,4 @@ now read D. J. Bernstein's
 and think about the principles Bernstein is applying. Study CVEs 2020-13776,
 2017-100082, and 2016-7795 - each exposing vulnerabilities discovered in
 systemd - and think about how they might have been avoided were systemd rather
-built in line with different principles, e.g. those of Bernstein.
+built in a *principled* way, e.g. as in the tradition of Bernstein.
