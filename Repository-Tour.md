@@ -5,6 +5,7 @@ The InitWare source tree is organised hierarchically:
     of the system
     - `linux/`: Linux-specific manager code.
     - `ptgroup/`: Process Tracking Groups and drivers therefor.
+    - `rcng/`: Mewburn RC (or rcNG) compatibility.
 * `common/`: Source files and headers used commonly by executables and libraries
   both.
 * `doc/`: Documentation.
@@ -26,5 +27,7 @@ The InitWare source tree is organised hierarchically:
     - `linprocfs/`: Process state retrieval using the GNU/Linux ProcFS interface.
 * `share/`: Architecture-independent shared data.
   - `unitfiles/`: Unit description files.
+* `src/`: Code inherited from systemd which has yet to be either integrated or
+   disposed of.
 * `test/`: Software tests.
 * `vendor/`: External projects built as part of InitWare.
