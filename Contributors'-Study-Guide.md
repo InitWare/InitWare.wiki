@@ -41,12 +41,13 @@ from UNIX V7.
 [`/etc/rc` file](https://github.com/v7unix/v7unix/blob/master/v7/etc/rc)
 from UNIX V7. When UNIX V7 was released in the 70s, this was all that needed
 doing to bring up a system. `init` simply ran `/etc/rc` to initialise the
-system before it proceeds to run. When daemons started to appear, the clean
-system began to become messier. Think about 
+system before it proceeds to run `getty` instances to allow console login.
+When daemons started to appear, the clean system became messier:
 3. Look at the
 [`/etc/rc` file](https://github.com/freebsd/freebsd-src/blob/7b988fe73c5dfb6c7f9e9d10d25792459fb0d2f0/etc/rc)
-from an old version of FreeBSD. BSD init still basically works the same as the
-UNIX V7 init from which it descends.
+from an old version of FreeBSD. BSD init still basically works the same as
+the UNIX V7 init from which it descends - but note the distinction between
+`init` and `rc`.
 
 ## Problems of traditional UNIX service management, and alternative designs
 
