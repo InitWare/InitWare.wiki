@@ -68,7 +68,7 @@ are really the solution to the problems posed.
 [Rethinking PID 1](http://0pointer.de/blog/projects/systemd.html), which
 introduced systemd for the first time and argues against the event-based
 approach.
-6. Read Jonathag n de Boyne Pollard's
+6. Read Jonathan de Boyne Pollard's
 [Readiness protocol problems with Unix daemons](http://jdebp.uk/FGA/unix-daemon-readiness-protocol-problems.html).
 
 These should furnish you with a good understanding of why traditional Unix
