@@ -92,7 +92,7 @@ power, flexibility, and limitations alike, is crucial.
 
 Remind yourself of the work you read earlier on philosophies of software, and
 now read D. J. Bernstein's
-(Why is qmail secure?)[https://cr.yp.to/qmail/guarantee.html]
+[Why is qmail secure?](https://cr.yp.to/qmail/guarantee.html)
 and think about the principles Bernstein is applying. Study CVEs 2020-13776,
 2017-100082, and 2016-7795 - each exposing vulnerabilities discovered in
 systemd - and think about how they might have been avoided were systemd rather
