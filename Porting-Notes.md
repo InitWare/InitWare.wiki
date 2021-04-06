@@ -23,20 +23,7 @@ An intimidatingly huge list!
 
 Let's put aside that several of these are, in fact, POSIX standard facilities
 (namely SCM_RIGHTS, mkostemp(), waitid(), O_DIRECTORY, and POSIX capabilities.)
-Poettering once said:
 
-> I think you might be able to find a job opening as sheep herder in Scotland or
-> so, which still works basically the same as 200 years ago. There, things won't
-> be so damn fast as in the computer industry. And if you are lucky then cell phone
-> reception won't be available in the Scottish highlands
-
-I can tell Poettering as a Highlander (by grace of God) that we have mobile
-phone reception in the Highlands and have had for some time. To label
-a whole suite of functionality as Linux-only when in fact it has been in the
-POSIX standard for years makes one wonder whether it's his place that "works
-the same as 200 years ago." No signal to look it up with?
-
-Portability appears ill-defined here.
 We must make a clearer definition of what portability means, lest we should 
 hold ourselves to an impossible standard. Portability in the sense of
 maintaining an identical feature-set on every platform is indeed outwith the
