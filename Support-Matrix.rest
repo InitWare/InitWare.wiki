@@ -1,0 +1,99 @@
+##############
+Support Matrix
+##############
+
+InitWare's features vary across its supported platforms. Enumerated below are details
+on which features are supported on which platforms:
+
+.. list-table:: Support Matrix
+   :header-rows: 1
+
+   * - Platform
+     - Min. ver.
+     - Notify
+     - Tracking
+     - System
+     - User
+     - Login
+   * - NetBSD
+     - 9.0
+     - Datagram
+     - KQueue
+     - Yes
+     - Yes
+     - Yes
+   * - FreeBSD
+     - 13.0
+     - Datagram
+     - KQueue
+     - No
+     - Yes
+     - No
+   * - DragonFly BSD
+     - 5.8
+     - Datagram
+     - KQueue
+     - No
+     - Yes
+     - No
+   * - OpenBSD
+     - 13.0
+     - Insecure [#]_
+     - KQueue
+     - No
+     - No
+     - No
+   * - GNU/Linux
+     - 3.6
+     - Datagram
+     - CGroup
+     - Yes
+     - Yes
+     - Yes
+
+.. [#] OpenBSD has no way to determine the credentials of the sender of a
+  datagram in the UNIX domain.
+.. [#] OpenBSD doesn't use PAM, but rather BSD/OS's BSD Auth subsystem. We
+  maun write a BSD Auth module to that end.
+
+Explanation
+===========
+
+SD-Notify
+---------
+
+This is the kind of sd_notify(3) interface supported. The three kinds are:
+
+ - Datagram: Uses a datagram socket with credential passing. Binary compatible
+   with systemd.
+ - Insecure: Uses a datagram socket without credential passing. Insecure as the
+   sender reports their own PID, and this could be falsified.
+
+*Datagram* is binary-compatible with systemd's interface, while *Insecure* is
+source compatible with systemd's interface *only if the provided sd_notify(3)
+functions are used*.
+
+Tracking
+--------
+
+Whether the service manager can track processes across forks, including
+notification on their exit. Either:
+
+- CGroup: CGroups are used.
+- KQueue: Kernel Queues are used. A PROC event filter is attached to each unit's
+  processes to provide tracking of forks and exits.
+
+System
+------
+
+Whether InitWare may run as system manager.
+
+User
+----
+
+Whether InitWare may run as user manager.
+
+Login
+-----
+
+Whether InitWare's login manager may run.
