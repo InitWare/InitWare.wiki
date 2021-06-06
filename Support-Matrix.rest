@@ -26,9 +26,9 @@ on which features are supported on which platforms:
      - 13.0
      - Datagram
      - KQueue
-     - No
      - Yes
-     - No
+     - Yes
+     - Yes
    * - DragonFly BSD
      - 5.8
      - Datagram
