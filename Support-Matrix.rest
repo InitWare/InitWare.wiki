@@ -37,7 +37,7 @@ on which features are supported on which platforms:
      - Yes
      - No
    * - OpenBSD
-     - 13.0
+     - 6.9
      - Insecure [#]_
      - KQueue
      - No
