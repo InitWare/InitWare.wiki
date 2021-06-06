@@ -42,7 +42,7 @@ on which features are supported on which platforms:
      - KQueue
      - No
      - No
-     - No
+     - No [#]_
    * - GNU/Linux
      - 3.6
      - Datagram
