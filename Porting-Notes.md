@@ -4,7 +4,7 @@ semantics as to make e.g. a Windows port unlikely. A number of features are
 further expected, beyond those provided for by the X/Open or POSIX standards,
 but these may be perfectly well provided by facilities on any number of systems.
 
-The codebase from which the InitWare Suite was forked, the X Desktop Group's
+The codebase from which the InitWare Suite was forked, the Free Desktop Organisation's
 `systemd`, is notorious for its unportability. In fact, per its author:
 
 >Porting systemd to other kernel is not feasible. We just use too many
