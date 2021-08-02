@@ -41,7 +41,7 @@ on which features are supported on which platforms:
      - Insecure [#]_
      - KQueue
      - No
-     - No
+     - Yes
      - No [#]_
    * - GNU/Linux
      - 3.6
