@@ -41,27 +41,6 @@ Alternatives:
 - Network AutoMagic (NWAM) on Illumos, Solaris.
 - NetworkMgr on FreeBSD.
 
-journald
---------
-
-**Insufficient benefit-to-flaws ratio.** This is a central events journal providing
-structured logging, syslog(3) compatibility, and flexible querying of logs.
-Unfortunately it commits the sin of handrolling its own binary format. It would
-be much wiser to have instead used SQLite.
-
-We hope to add an alternative events journal to InitWare in the future, which
-will be compatible with journald's native socket as well as implementing at
-least a significant subset of the sd-journal library and the journalctl tool.
-
-In the meantime, the default log output for InitWare services will be
-per-service text files, with dated lines delineating each attempt to start
-a service.
-
-Alternatives:
-- rsyslog
-- InitWare's default per-service text file logs.
-- Future journald-compatible logging service for InitWare.
-
 sd-bus and busctl
 -----------------
 
