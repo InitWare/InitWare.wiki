@@ -13,8 +13,8 @@ on which features are supported on which platforms:
      - Notify
      - Tracking
      - System
-     - User
-     - Login
+     - Auxiliary
+     - Session
    * - NetBSD
      - 9.0
      - Datagram
@@ -88,12 +88,13 @@ System
 
 Whether InitWare may run as system manager.
 
-User
-----
+Auxiliary
+---------
 
-Whether InitWare may run as user manager.
+Whether InitWare may run as an auxiliary service manager under another init
+system.
 
-Login
------
+Session
+-------
 
-Whether InitWare's login manager may run.
+Whether InitWare's session manager may run.
