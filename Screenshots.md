@@ -18,5 +18,6 @@ Viewing the Event Log with `evctl`:
 
 ![](https://i.imgur.com/l54oZE4.png)
 
+Console output:
 
-
+![](https://i.imgur.com/yAhnNuC.png)
