@@ -47,6 +47,8 @@ while the [systemd.io homepage] calls it "a suite of basic building blocks for a
 Linux system". The latter definition is unbounded; a 'basic building block' can
 be virtually anything imaginable.
 
+[systemd.io homepage]: https://systemd.io
+
 What is most striking is that many of the components really are *not* integrated
 that closely with the others. `systemd-networkd`, for example, is an entirely
 separate daemon which has no special integration with the service manager, even
