@@ -43,6 +43,14 @@ on which features are supported on which platforms:
      - No
      - Yes
      - No [#]_
+   *
+     - macOS
+     - 10.12
+     - Insecure
+     - KQueue
+     - No
+     - Yes
+     - No
    * - GNU/Linux
      - 3.6
      - Datagram
