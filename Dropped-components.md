@@ -4,6 +4,13 @@ to systemd post-forking will not necessarily be imported to the InitWare
 project. This page will serve to summarise why these components are not present
 in InitWare, with advice on alternatives.
 
+**Do not think that dropping a component necessarily means less functionality.**
+InitWare has a modular focus and the omission of e.g. udev is accompanied by the
+addition of *greater* flexibility - you can use InitWare with various other device
+managers. Ultimately, InitWare used with udev from elsewhere (e.g. the official
+systemd udev) provides the exact same featureset as does systemd with its own
+udev. *See the [Truths & Myths](Truths-and-Myths) article.*
+
 Each entry begins (in bold) with a short description of the principal reason(s)
 why the component was dropped, followed by a brief explanation of the function
 of the component, and closing with a list of possible alternatives, if relevant.
