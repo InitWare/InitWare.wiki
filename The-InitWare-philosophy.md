@@ -2,7 +2,7 @@ Most forks spring from philosophical differences between the origin project and
 the fork instigators. InitWare's philosophy differs from that of systemd by the
 Three Shoulds:
 
-1. **InitWare should be  highly portable**. It runs on all major BSDs (except
+1. **InitWare should be  highly portable**. It runs on all major BSDs (including
    macOS) as well as GNU/Linux. Ports to other Unix platforms (e.g. Illumos) are
    a future goal.
 2. **InitWare should be modular** to a significantly greater degree than systemd.
@@ -38,7 +38,7 @@ particular goal is that the job scheduler (in systemd, the `systemd` binary) be
 able to intercommunicate with other daemons, each supervising particular classes
 of unit, so that diverse new classes of unit might all be scheduled and managed
 by a uniform interface. The `.device` units of systemd are a sign and exemplar
-of what could be done.
+of what could be done. A good first demonstration would be the ability for user units to specify dependencies on system units 
 
 ## Clearly-defined scope
 
