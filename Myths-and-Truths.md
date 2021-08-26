@@ -28,6 +28,12 @@ to the BSD systems was not terribly difficult. Most Linux interfaces on which
 systemd really did depend had comparable alternatives available on BSD systems.
 See the [Porting notes](https://github.com/InitWare/InitWare/wiki/Porting-Notes).
 
+#### Myth: *InitWare's portability makes it less featureful than systemd*
+
+*Truth*: The InitWare daemons, commands, and libraries, when built for GNU/Linux,
+have the exact same functionality as their systemd counterparts. InitWare's portability
+was achieved not by deleting features, but by abstracting them.
+
 #### Myth: *InitWare has no `.device` units as it doesn't include udev*
 
 *Truth*: InitWare can integrate with udev, eudev, or even with other device
