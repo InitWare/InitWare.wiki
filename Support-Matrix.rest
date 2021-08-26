@@ -38,15 +38,15 @@ on which features are supported on which platforms:
      - No
    * - OpenBSD
      - 6.9
-     - Insecure [#]_
+     - Insecure [1]_
      - KQueue
      - No
      - Yes
-     - No [#]_
+     - No [2]_
    *
      - macOS
      - 10.12
-     - Insecure
+     - Insecure [1]_
      - KQueue
      - No
      - Yes
@@ -59,9 +59,9 @@ on which features are supported on which platforms:
      - Yes
      - Yes
 
-.. [#] OpenBSD has no way to determine the credentials of the sender of a
-  datagram in the UNIX domain.
-.. [#] OpenBSD doesn't use PAM, but rather BSD/OS's BSD Auth subsystem. We
+.. [1] OpenBSD and macOS have no way to determine the credentials of the
+  sender of a datagram in the UNIX domain.
+.. [2] OpenBSD doesn't use PAM, but rather BSD/OS's BSD Auth subsystem. We
   maun write a BSD Auth module to that end.
 
 Explanation
