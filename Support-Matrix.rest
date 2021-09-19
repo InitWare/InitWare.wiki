@@ -34,14 +34,14 @@ on which features are supported on which platforms:
      - Datagram
      - KQueue
      - No
-     - Yes
+     - Not recently tested
      - No
    * - OpenBSD
      - 6.9
      - Insecure [1]_
      - KQueue
      - No
-     - Yes
+     - Not recently tested
      - No [2]_
    *
      - macOS
@@ -49,7 +49,7 @@ on which features are supported on which platforms:
      - Insecure [1]_
      - KQueue
      - No
-     - Yes
+     - Not recently tested
      - No
    * - GNU/Linux
      - 3.6
@@ -63,6 +63,10 @@ on which features are supported on which platforms:
   sender of a datagram in the UNIX domain.
 .. [2] OpenBSD doesn't use PAM, but rather BSD/OS's BSD Auth subsystem. We
   maun write a BSD Auth module to that end.
+
+Note that while InitWare was ported to OpenBSD, macOS, and DragonFly BSD, it has
+not recently been tested on these platforms; it may not build or work right at
+the moment.
 
 Explanation
 ===========
