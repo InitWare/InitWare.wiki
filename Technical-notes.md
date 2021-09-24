@@ -1,1 +1,1 @@
-- O_NOFOLLOW is a frequent offender when it comes to things going wrong. It should return ELOOP by POSIX but FreeBSD returns EMLOOP and NetBSD returns EFTYPE. I had to figure this out twice, having forgotten the first time.
+- O_NOFOLLOW is a frequent offender when it comes to things going wrong. It should return ELOOP by POSIX but FreeBSD returns EMLINK and NetBSD returns EFTYPE. I had to figure this out twice, having forgotten the first time.
