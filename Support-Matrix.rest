@@ -41,7 +41,7 @@ on which features are supported on which platforms:
      - Insecure [1]_
      - KQueue
      - No
-     - Not recently tested
+     - Yes
      - No [2]_
    *
      - macOS
