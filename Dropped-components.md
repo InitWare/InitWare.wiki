@@ -49,6 +49,13 @@ unportable to other platforms. It has very little integration of note with
 the systemd service manager - `network-online.target` is basically no change
 to the situation before systemd existed.
 
+In the future, we hope to have support for proper integration with other network
+managers via the Delegated Restarters mechanism. For example, we might use a
+delegated restarter to export NetworkManager's network interfaces as units in
+the graph, so that e.g. one could have a service unit that depends on
+`somenetworkinterface.network`. This would be a significant improvement over
+what systemd with systemd-networkd offers.
+
 Alternatives:
 - NetworkManager on GNU/Linux.
 - Network AutoMagic (NWAM) on Illumos, Solaris.
@@ -57,10 +64,37 @@ Alternatives:
 sd-bus and busctl
 -----------------
 
-**Provided elsewhere.** A libdbus alternative slightly less programmer-hostile
-than libdbus itself, and a D-Bus introspection tool. Another project already
-maintains it as an independent form - we recommend using that.
+**Provided elsewhere.**  ​A libdbus alternative slightly less programmer-hostile
+than libdbus itself, and a D-Bus introspection tool. Although InitWare does
+provide an sd-bus, we recommend using another project which already maintains it
+as an independent package instead: Basu.
 
 Alternatives:
 - [Basu](https://github.com/emersion/basu), an independent version of sd-bus
-  and busctl, already portable to FreeBSD.
+ ​and busctl, already portable to FreeBSD
+
+
+Others excluded
+---------------
+
+All of these are **outwith scope** because they are not particularly integrated
+with systemd anyway, are fundamentally separate concerns, and require particular
+expertise to write well; in the cases of some of them like cryptsetup, it would
+be downright socially irresponsible and ethically intolerable to try to maintain
+them without that expertise.
+
+- systemd-boot, a bootloader
+- cryptsetup/cryptenroll, things related to encrypted disks etc.
+- timesyncd, an NTP client
+- systemd-repart etc, repartitioning tools
+
+Undecided
+---------
+
+We haven't looked in depth at these systemd components and therefore are not yet
+sure on what course of action to follow with them.
+
+- machined/machinectl
+- portabled
+- sysext
+- homed
