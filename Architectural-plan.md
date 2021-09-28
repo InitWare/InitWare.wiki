@@ -23,5 +23,5 @@ It's first important to understand what some of the current responsibilities of 
   - Maintaining a state machine for these processes to handle e.g. requests to end those processes.
   - Monitoring `/proc/self/mountinfo` for updates to mount table
 - Device unit management:
- - Enumerating the device tree to add units for each device
- - Listening to the udev daemon's NetLink connector for plug/unplug events to accordingly mark up or down these units
+  - Enumerating the device tree to add units for each device
+  - Listening to the udev daemon's NetLink connector for plug/unplug events to accordingly mark up or down these units
