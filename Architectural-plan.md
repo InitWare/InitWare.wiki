@@ -1,4 +1,4 @@
-One of the main goals of InitWare is to refactor systemd-the-service-manager (i.e. the PID 1 or per-user service manager; hereinafter called just "systemd" for brevity) into a properly modular system; to refactor the one monolithic, generalist daemon into a number of specialised daemons communicating over clearly-defined interfaces and with as much fault-tolerance as possible.
+One of the main goals of InitWare is to refactor systemd-the-service-manager (i.e. the PID 1 or per-user service manager; hereinafter called just "systemd" for brevity) into a properly modular system; to refactor the one monolithic, generalist daemon into a number of specialised helper binaries, libraries, and daemons, communicating over clearly-defined interfaces and with as much fault-tolerance as possible.
 
 It's first important to understand what some of the current responsibilities of systemd-the-service-manager are:
 
