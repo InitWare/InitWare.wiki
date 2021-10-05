@@ -19,18 +19,21 @@ concepts, principles, and design choices.
 [Basics of the Unix Philosophy](http://www.catb.org/~esr/writings/taoup/html/ch01s06.html).
 2. Read the Anti-Foreword, Preface, and Chapter I of the
 [UNIX Hater's Handbook](https://web.mit.edu/~simsong/www/ugh.pdf), then Apendix
-C, Richard P Gabriel's "The Rise of Worse is Better", and think about whether
-Unix really lived up to the the "Unix Philosophy".
+C, Richard P Gabriel's "The Rise of Worse is Better". You might ask yourself
+whether you think UNIX itself really lived up to the UNIX philosophy.
 3. Read at least a little of Alan Kay's
-[Early History of Smalltalk](http://worrydream.com/EarlyHistoryOfSmalltalk/) and
+[Early History of Smalltalk](http://worrydream.com/EarlyHistoryOfSmalltalk/) to help
 disabuse yourself of any Java or C++-inspired misunderstandings of what he meant
 object-oriented programming to mean.
 4. Read M. P. Weiher's
 [What Alan Kay Got Wrong About Objects](https://blog.metaobject.com/2019/11/what-alan-kay-got-wrong-about-objects.html).
 
-These should help you to appreciate some diverse philosophies of software, all
-of which in fact share many common principles, even though they are expressed in
-different terms and in different practical ways.
+These cover three different philosophies of software - the Unix Philosophy, the MIT
+or Lisp approach, and the Californian School of Object-Oriented Programming (plus
+Weiher's light revision of it).
+Each differs in the emphasis given to particular factors, but all are principled
+and systematic. Architecture will arise in software of anything other than the most
+trivial - all these philosophies argue that forethought should go into architecture.
 
 ## Service management in early UNIX
 
@@ -71,9 +74,9 @@ approach.
 6. Read Jonathan de Boyne Pollard's
 [Readiness protocol problems with Unix daemons](http://jdebp.uk/FGA/unix-daemon-readiness-protocol-problems.html).
 
-These should furnish you with a good understanding of why traditional Unix
-service management schemes were limited enough that people sought to develop
-alternatives - note the diversity of solutions to these problems.
+These all address the limitations of traditional Unix service management (as
+in BSD and System V `init` and `rc`) and each discusses some approaches to
+improving on it. Note the diversity of solutions to these problems.
 
 ## Systemd's Holy Trinity
 
@@ -94,19 +97,19 @@ power, flexibility, and limitations alike, is crucial.
 
 ## Problems of systemd
 
-Try to think of some of these yourself.
+Some of these are raised in the articles above.
+This is the point at which InitWare sets off.
 
-An intimate familiarity with the Holy Trinity is helpful here.
-Consider `.device` units for example, and how
+-  First, consider the Holy Trinity:
+   - Consider `.device` units for example, and how
 they are very different to other units. A dependency generally causes
 the dependent to be automatically started before the depender, but devices
 cannot be 'started'. A start job on a `.device` unit simply waits to see
-if the device will appear or not.
-
-Remind yourself of the work you read earlier on philosophies of software, and
-now read D. J. Bernstein's
-[Why is qmail secure?](https://cr.yp.to/qmail/guarantee.html)
-and think about the principles Bernstein is applying. Study CVEs 2020-13776,
-2017-100082, and 2016-7795 - each exposing vulnerabilities discovered in
-systemd - and think about how they might have been avoided were systemd rather
-built in a *principled* way, e.g. as in the tradition of Bernstein.
+if the device will appear or not. 
+   - If systemd is to have a sort of universal object model of system resources,
+     shouldn't one be able to extend that object model to accommodate other resources?
+- Remind yourself of the philosophy of software you read earlier.
+  - Read D. J. Bernstein's [Why is qmail secure?](https://cr.yp.to/qmail/guarantee.html)
+  - Browse the [LangSec.org](https://langsec.org) homepage.
+  - Study systemd CVEs 2020-13776, 2017-100082, and 2016-7795. A langsec approach would
+    have prevented them all.
