@@ -1,9 +1,10 @@
 **Required runtime dependencies**:
 
-- D-Bus 1.4+
 - On all BSD platforms:
     - *[libinotify-kqueue](https://github.com/libinotify-kqueue/libinotify-kqueue)*
       v0.0.20180201+ (provided as `libinotify` in Ports, pkgsrc, and OpenPorts)
+- On FreeBSD:
+    - *fusefs-libs`
 
 **Optional runtime dependencies**:
 
