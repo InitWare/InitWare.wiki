@@ -1,3 +1,7 @@
+> There is no royal road to science, and only those who do not dread the fatiguing
+> climb of its steep paths have a chance of gaining its luminous summits.
+- _Carl Marx_
+
 The InitWare Suite of Middleware is concerned with a very important subject:
 that of the management of services. Every app and server on a modern Unix-like
 operating system stands in some way atop this foundation. Yet it remains a
