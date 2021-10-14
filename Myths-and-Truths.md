@@ -13,12 +13,14 @@ provided by a project of a differing philosophy.
 
 #### Myth: *BSD is irrelevant and should be treated like a "dead dog"*
 
-*Truth*: The epigones making these statements are irrelevant. BSD platforms are
-prolific. BSD systems (both genetically by descent from 4.3 BSD via Mach 2.5 and
-practically by provision of a standard BSD environment) called macOS and iOS
-have the 2nd greatest market share of desktop and mobile operating systems. Free
-and open-source BSD variants are also popular, and have a distinguished history
-as pioneers of free software.
+*Truth*: BSD platforms are prolific. BSD systems (both genetically by descent from
+4.3 BSD via Mach 2.5 and practically by provision of a standard BSD environment)
+called macOS and iOS have the 2nd greatest market share of desktop and mobile
+operating systems respectively. Free-software BSD variants are also very popular,
+appearing often in derivative form in embedded and specialised system, or serving
+content over the web, as well as advancing the state of operating systems research.
+They are of a distinguished lineage and have contributed to free software great
+contributions dating back to the early 1980s.
 
 #### Myth: *Systemd cannot be ported to other systems*
 
@@ -36,8 +38,9 @@ was achieved not by deleting features, but by abstracting them.
 
 #### Myth: *InitWare has no `.device` units as it doesn't include udev*
 
-*Truth*: InitWare can integrate with udev, eudev, or even with other device
-event systems to provide `.device` units. Note also the next myth.
+*Truth*: InitWare can cooperate with udev, eudev, or even with other device
+event systems to provide `.device` units which behave just like those of systemd.
+Note also the next myth.
 
 #### Myth: *As InitWare has less code than systemd, it's less powerful*
 
